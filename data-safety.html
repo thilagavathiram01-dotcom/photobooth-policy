@@ -112,6 +112,22 @@
               <td>App functionality; Security</td>
             </tr>
             <tr>
+              <td>Device or other IDs</td>
+              <td><strong>Advertising ID</strong></td>
+              <td><span class="pill yes">Yes</span></td>
+              <td><span class="pill yes">Yes</span></td>
+              <td>Optional</td>
+              <td>Advertising/marketing; Analytics; Fraud prevention</td>
+            </tr>
+            <tr>
+              <td>App activity</td>
+              <td><strong>Other user actions</strong></td>
+              <td><span class="pill yes">Yes</span></td>
+              <td><span class="pill yes">Yes</span></td>
+              <td>Optional</td>
+              <td>Advertising/marketing; Analytics</td>
+            </tr>
+            <tr>
               <td>Personal info</td>
               <td>Email address</td>
               <td><span class="pill no">No**</span></td>
@@ -135,13 +151,22 @@
               <td>—</td>
               <td>—</td>
             </tr>
+            <tr>
+              <td>Diagnostics</td>
+              <td><strong>Diagnostics and other app performance data</strong></td>
+              <td><span class="pill yes">Yes</span></td>
+              <td><span class="pill yes">Yes</span></td>
+              <td>Optional</td>
+              <td>Analytics; Fraud prevention and security</td>
+            </tr>
           </tbody>
         </table>
       </div>
       <p>
         <strong>* Shared only when you choose to create a share link.</strong> The creation is stored
-        on our servers and can be viewed by anyone who has the link. We do not share content for
-        advertising.
+        on our servers and can be viewed by anyone who has the link. Your photos, audio, and messages
+        are not used for advertising. Advertising ID, ad interaction, and diagnostic data are shared
+        with Google AdMob to serve and measure ads, subject to consent choices.
       </p>
       <p>
         <strong>** Current build only.</strong> If account features are enabled, declare email and
@@ -150,7 +175,7 @@
       <p>
         <strong>Not collected:</strong> precise or approximate location, financial info, health info,
         contacts, calendar, SMS or MMS, call logs, web browsing history, search history, installed
-        apps, advertising ID, or other sensitive data types.
+        apps, or other sensitive data types.
       </p>
     </div>
 
@@ -160,10 +185,10 @@
         <div class="check"><span class="tick">✓</span><span><strong>Encrypted in transit:</strong> Yes — all App and sharing traffic uses HTTPS/TLS.</span></div>
         <div class="check"><span class="tick">✓</span><span><strong>Data deletion available:</strong> Yes — delete creations in the App, clear App data, uninstall, or email us to delete server-side content.</span></div>
         <div class="check"><span class="tick">✓</span><span><strong>Data sold:</strong> No.</span></div>
-        <div class="check"><span class="tick">✓</span><span><strong>Shared for advertising or cross-context behavioral advertising:</strong> No.</span></div>
-        <div class="check"><span class="tick">✓</span><span><strong>Used for advertising or marketing:</strong> No.</span></div>
-        <div class="check"><span class="tick">✓</span><span><strong>Used for personalization:</strong> No — lenses, frames, and filters are not driven by collected personal data.</span></div>
-        <div class="check"><span class="tick">✓</span><span><strong>Used for analytics:</strong> No third-party analytics SDK is included.</span></div>
+        <div class="check"><span class="tick">✓</span><span><strong>Shared for advertising or cross-context behavioral advertising:</strong> Yes — Advertising ID, ad interaction, and diagnostic data are shared with Google AdMob to serve ads, subject to consent/opt-out choices.</span></div>
+        <div class="check"><span class="tick">✓</span><span><strong>Used for advertising or marketing:</strong> Yes — by the Google Mobile Ads SDK to serve and measure ads. The App’s photos, audio, and messages are not used for ads.</span></div>
+        <div class="check"><span class="tick">✓</span><span><strong>Used for personalization:</strong> Ads may be personalized by AdMob based on the Advertising ID and consent choices. Lenses, frames, and filters are not driven by collected personal data.</span></div>
+        <div class="check"><span class="tick">✓</span><span><strong>Used for analytics:</strong> The AdMob SDK processes ad performance and diagnostic data (shared with Google). No separate product analytics SDK is included.</span></div>
         <div class="check"><span class="tick">✓</span><span><strong>Used for fraud prevention and security:</strong> Yes — server logs and the anonymous app identifier help prevent abuse and secure the Service.</span></div>
         <div class="check"><span class="tick">✓</span><span><strong>Account creation:</strong> No in the current build. If enabled, declare email/name and provide account deletion.</span></div>
       </div>
@@ -175,15 +200,16 @@
         <li><strong>Does your app collect or share any of the required user data types?</strong> Yes.</li>
         <li><strong>Is all of the user data collected by your app encrypted in transit?</strong> Yes.</li>
         <li><strong>Do you provide a way for users to request that their data be deleted?</strong> Yes.</li>
-        <li><strong>Data types collected:</strong> Photos; Voice or sound recordings; Other in-app messages; Other device or other IDs.</li>
-        <li><strong>Data types shared:</strong> Photos; Voice or sound recordings; Other in-app messages — only through user-initiated share links.</li>
-        <li><strong>Purposes:</strong> App functionality; Security and fraud prevention.</li>
-        <li><strong>Optional or required:</strong> Optional — only when the user chooses to capture, create, or share content.</li>
+        <li><strong>Data types collected:</strong> Photos; Voice or sound recordings; Other in-app messages; Advertising ID; Other device or other IDs; Other user actions (ad interactions); Diagnostics and other app performance data (via Google Mobile Ads SDK).</li>
+        <li><strong>Data types shared:</strong> Photos; Voice or sound recordings; Other in-app messages — only through user-initiated share links. Advertising ID, ad interactions, and diagnostics — with Google AdMob for ad serving/measurement.</li>
+        <li><strong>Purposes:</strong> App functionality; Advertising/marketing; Analytics; Security and fraud prevention.</li>
+        <li><strong>Optional or required:</strong> Optional — App content is collected only when the user chooses to capture, create, or share content. Ad data is subject to consent and device opt-out choices.</li>
         <li><strong>Account creation:</strong> No in the current build.</li>
       </ul>
       <p class="note">
-        Keep this page and the privacy policy in sync with the build you upload. If you add analytics,
-        ads, accounts, crash reporting, or new uploads, update the Data Safety declaration first.
+        Keep this page and the privacy policy in sync with the build you upload. Ads are included via
+        Google AdMob; if you change ad providers, accounts, analytics, or uploads, update the Data
+        Safety declaration first.
       </p>
     </div>
 
