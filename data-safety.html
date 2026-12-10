@@ -128,6 +128,14 @@
               <td>Advertising/marketing; Analytics</td>
             </tr>
             <tr>
+              <td>App activity</td>
+              <td><strong>App interactions</strong></td>
+              <td><span class="pill yes">Yes</span></td>
+              <td><span class="pill yes">Yes</span></td>
+              <td>Optional</td>
+              <td>Analytics</td>
+            </tr>
+            <tr>
               <td>Personal info</td>
               <td>Email address</td>
               <td><span class="pill no">No**</span></td>
@@ -188,7 +196,7 @@
         <div class="check"><span class="tick">✓</span><span><strong>Shared for advertising or cross-context behavioral advertising:</strong> Yes — Advertising ID, ad interaction, and diagnostic data are shared with Google AdMob to serve ads, subject to consent/opt-out choices.</span></div>
         <div class="check"><span class="tick">✓</span><span><strong>Used for advertising or marketing:</strong> Yes — by the Google Mobile Ads SDK to serve and measure ads. The App’s photos, audio, and messages are not used for ads.</span></div>
         <div class="check"><span class="tick">✓</span><span><strong>Used for personalization:</strong> Ads may be personalized by AdMob based on the Advertising ID and consent choices. Lenses, frames, and filters are not driven by collected personal data.</span></div>
-        <div class="check"><span class="tick">✓</span><span><strong>Used for analytics:</strong> The AdMob SDK processes ad performance and diagnostic data (shared with Google). No separate product analytics SDK is included.</span></div>
+        <div class="check"><span class="tick">✓</span><span><strong>Used for analytics:</strong> Yes — Firebase Analytics measures screen views and product events (IDs/counts only, no content). The AdMob SDK also processes ad performance and diagnostic data.</span></div>
         <div class="check"><span class="tick">✓</span><span><strong>Used for fraud prevention and security:</strong> Yes — server logs and the anonymous app identifier help prevent abuse and secure the Service.</span></div>
         <div class="check"><span class="tick">✓</span><span><strong>Account creation:</strong> No in the current build. If enabled, declare email/name and provide account deletion.</span></div>
       </div>
@@ -200,8 +208,8 @@
         <li><strong>Does your app collect or share any of the required user data types?</strong> Yes.</li>
         <li><strong>Is all of the user data collected by your app encrypted in transit?</strong> Yes.</li>
         <li><strong>Do you provide a way for users to request that their data be deleted?</strong> Yes.</li>
-        <li><strong>Data types collected:</strong> Photos; Voice or sound recordings; Other in-app messages; Advertising ID; Other device or other IDs; Other user actions (ad interactions); Diagnostics and other app performance data (via Google Mobile Ads SDK).</li>
-        <li><strong>Data types shared:</strong> Photos; Voice or sound recordings; Other in-app messages — only through user-initiated share links. Advertising ID, ad interactions, and diagnostics — with Google AdMob for ad serving/measurement.</li>
+        <li><strong>Data types collected:</strong> Photos; Voice or sound recordings; Other in-app messages; Advertising ID; Other device or other IDs; Other user actions (ad interactions); App interactions (screen views/product events via Firebase Analytics); Diagnostics and other app performance data (via Google SDKs).</li>
+        <li><strong>Data types shared:</strong> Photos; Voice or sound recordings; Other in-app messages — only through user-initiated share links. Advertising ID, ad interactions, app interactions, and diagnostics — with Google AdMob/Firebase for ad serving and measurement.</li>
         <li><strong>Purposes:</strong> App functionality; Advertising/marketing; Analytics; Security and fraud prevention.</li>
         <li><strong>Optional or required:</strong> Optional — App content is collected only when the user chooses to capture, create, or share content. Ad data is subject to consent and device opt-out choices.</li>
         <li><strong>Account creation:</strong> No in the current build.</li>
